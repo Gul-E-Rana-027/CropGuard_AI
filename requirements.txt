@@ -1,0 +1,46 @@
+# ============================================================
+# AI Crop Disease Detection & Treatment Advisor
+# Requirements File — Install with: pip install -r requirements.txt
+# Tested with: Python 3.13.5
+# Last updated: 2026
+# ============================================================
+
+# Core ML & Deep Learning
+torch==2.7.0                  # Latest — full Python 3.13 support
+torchvision==0.22.0           # Must match torch version
+timm==1.0.27                  # Pre-trained models (EfficientNet, ViT, etc.)
+Pillow==12.2.0                # Image processing — Python 3.13 compatible
+
+# Data & Science
+numpy==2.2.6                  # NumPy 2.x — required for Python 3.13
+pandas==3.0.3                 # Latest stable
+scikit-learn==1.8.0           # Latest stable
+matplotlib==3.10.9            # Latest stable
+seaborn==0.13.2               # Latest stable
+opencv-python==4.13.0.92      # Latest — Python 3.13 wheels available
+
+# API Backend (FastAPI)
+fastapi==0.136.1              # Latest stable
+uvicorn[standard]==0.47.0     # Latest stable
+python-multipart==0.0.29      # For file upload in API
+pydantic==2.13.4              # Latest stable
+
+# Web App (Streamlit)
+streamlit==1.57.0             # Latest stable
+streamlit-extras==1.6.0       # Latest stable
+
+# Utilities
+python-dotenv==1.2.2          # Latest stable
+httpx==0.28.1                 # Latest stable
+aiofiles==25.1.0              # Latest stable — Python 3.13 compatible
+loguru==0.7.3                 # Beautiful logging
+tqdm==4.67.3                  # Progress bars
+
+# Translation (Multi-language support)
+# NOTE: googletrans==4.0.0rc1 is broken on Python 3.13.
+# Use deep-translator instead — actively maintained, no issues.
+deep-translator==1.11.4
+
+# Testing
+pytest==9.0.3                 # Latest stable — Python 3.13 support
+pytest-asyncio==1.3.0         # Latest stable

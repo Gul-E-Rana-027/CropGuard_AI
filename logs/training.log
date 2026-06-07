@@ -1,0 +1,49 @@
+2026-05-18 14:01:22.175 | INFO     | __main__:train:167 - Training on device: cpu
+2026-05-18 14:01:22.180 | INFO     | __main__:train:181 - Loading dataset from C:\Users\Sk868\OneDrive\Desktop\CODE_Cryptical_IT\final\CropGuard_AI_Project\crop_disease_ai\data\PlantVillage...
+2026-05-18 14:01:22.218 | INFO     | __main__:train:191 - Found 14557 images across 15 classes
+2026-05-18 14:01:22.221 | INFO     | __main__:train:197 - Saved class names to C:\Users\Sk868\OneDrive\Desktop\CODE_Cryptical_IT\final\CropGuard_AI_Project\crop_disease_ai\data\class_names.json
+2026-05-18 14:01:40.401 | INFO     | __main__:train:258 - Starting training for 20 epochs...
+2026-05-18 14:07:56.975 | INFO     | __main__:train:299 - Epoch  1/20 | Train Loss: 1.9469 | Train Acc: 61.3% | Val Loss: 1.3694 | Val Acc: 77.8% | LR: 9.94e-05
+2026-05-18 14:07:57.059 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 77.8%
+2026-05-18 14:14:12.256 | INFO     | __main__:train:299 - Epoch  2/20 | Train Loss: 1.2282 | Train Acc: 79.7% | Val Loss: 1.1162 | Val Acc: 83.3% | LR: 9.76e-05
+2026-05-18 14:14:12.325 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 83.3%
+2026-05-18 14:20:28.861 | INFO     | __main__:train:299 - Epoch  3/20 | Train Loss: 1.0833 | Train Acc: 83.7% | Val Loss: 1.0410 | Val Acc: 85.5% | LR: 9.46e-05
+2026-05-18 14:20:28.940 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 85.5%
+2026-05-18 14:26:47.298 | INFO     | __main__:train:299 - Epoch  4/20 | Train Loss: 1.0183 | Train Acc: 85.5% | Val Loss: 0.9973 | Val Acc: 87.0% | LR: 9.05e-05
+2026-05-18 14:26:47.377 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 87.0%
+2026-05-18 14:33:00.414 | INFO     | __main__:train:299 - Epoch  5/20 | Train Loss: 0.9801 | Train Acc: 87.4% | Val Loss: 0.9702 | Val Acc: 88.2% | LR: 8.55e-05
+2026-05-18 14:33:00.515 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 88.2%
+2026-05-18 14:33:00.515 | INFO     | __main__:train:265 - Unfreezing backbone for full fine-tuning...
+2026-05-18 14:53:18.480 | INFO     | __main__:train:299 - Epoch  6/20 | Train Loss: 0.9109 | Train Acc: 90.3% | Val Loss: 0.8749 | Val Acc: 91.7% | LR: 9.88e-06
+2026-05-18 14:53:18.671 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 91.7%
+2026-05-18 15:14:20.727 | INFO     | __main__:train:299 - Epoch  7/20 | Train Loss: 0.8243 | Train Acc: 94.3% | Val Loss: 0.8289 | Val Acc: 93.5% | LR: 9.51e-06
+2026-05-18 15:14:20.909 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 93.5%
+2026-05-18 15:34:38.835 | INFO     | __main__:train:299 - Epoch  8/20 | Train Loss: 0.7722 | Train Acc: 96.3% | Val Loss: 0.7922 | Val Acc: 95.0% | LR: 8.92e-06
+2026-05-18 15:34:39.024 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 95.0%
+2026-05-18 15:53:16.787 | INFO     | __main__:train:299 - Epoch  9/20 | Train Loss: 0.7333 | Train Acc: 97.6% | Val Loss: 0.7921 | Val Acc: 95.2% | LR: 8.14e-06
+2026-05-18 15:53:16.955 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 95.2%
+2026-05-18 16:11:29.877 | INFO     | __main__:train:299 - Epoch 10/20 | Train Loss: 0.7094 | Train Acc: 98.4% | Val Loss: 0.7475 | Val Acc: 95.6% | LR: 7.20e-06
+2026-05-18 16:11:30.024 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 95.6%
+2026-05-18 16:30:29.973 | INFO     | __main__:train:299 - Epoch 11/20 | Train Loss: 0.6879 | Train Acc: 98.9% | Val Loss: 0.7323 | Val Acc: 96.3% | LR: 6.15e-06
+2026-05-18 16:30:30.145 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 96.3%
+2026-05-18 16:49:34.351 | INFO     | __main__:train:299 - Epoch 12/20 | Train Loss: 0.6732 | Train Acc: 99.3% | Val Loss: 0.7231 | Val Acc: 96.6% | LR: 5.05e-06
+2026-05-18 16:49:34.521 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 96.6%
+2026-05-18 17:08:45.528 | INFO     | __main__:train:299 - Epoch 13/20 | Train Loss: 0.6609 | Train Acc: 99.5% | Val Loss: 0.7160 | Val Acc: 96.4% | LR: 3.95e-06
+2026-05-18 17:27:47.097 | INFO     | __main__:train:299 - Epoch 14/20 | Train Loss: 0.6533 | Train Acc: 99.6% | Val Loss: 0.7116 | Val Acc: 96.5% | LR: 2.90e-06
+2026-05-18 17:46:51.447 | INFO     | __main__:train:299 - Epoch 15/20 | Train Loss: 0.6477 | Train Acc: 99.7% | Val Loss: 0.7047 | Val Acc: 96.9% | LR: 1.96e-06
+2026-05-18 17:46:51.624 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 96.9%
+2026-05-18 18:05:56.586 | INFO     | __main__:train:299 - Epoch 16/20 | Train Loss: 0.6445 | Train Acc: 99.7% | Val Loss: 0.7302 | Val Acc: 96.9% | LR: 1.18e-06
+2026-05-18 18:25:04.340 | INFO     | __main__:train:299 - Epoch 17/20 | Train Loss: 0.6416 | Train Acc: 99.8% | Val Loss: 0.7032 | Val Acc: 96.9% | LR: 5.90e-07
+2026-05-18 18:44:42.419 | INFO     | __main__:train:299 - Epoch 18/20 | Train Loss: 0.6412 | Train Acc: 99.8% | Val Loss: 0.7034 | Val Acc: 97.0% | LR: 2.24e-07
+2026-05-18 18:44:42.586 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 97.0%
+2026-05-18 19:04:04.452 | INFO     | __main__:train:299 - Epoch 19/20 | Train Loss: 0.6392 | Train Acc: 99.8% | Val Loss: 0.7001 | Val Acc: 97.1% | LR: 1.00e-07
+2026-05-18 19:04:04.640 | INFO     | __main__:train:320 - ✅ New best model saved! Val Acc: 97.1%
+2026-05-18 19:22:54.691 | INFO     | __main__:train:299 - Epoch 20/20 | Train Loss: 0.6398 | Train Acc: 99.8% | Val Loss: 0.7044 | Val Acc: 96.9% | LR: 2.24e-07
+2026-05-18 19:22:54.691 | INFO     | __main__:train:332 - 
+==================================================
+Training Complete!
+Best Validation Accuracy: 97.1%
+Total Training Time: 321.2 minutes
+Model saved to: C:\Users\Sk868\OneDrive\Desktop\CODE_Cryptical_IT\final\CropGuard_AI_Project\crop_disease_ai\model\crop_disease_model.pth
+==================================================
+2026-05-18 19:22:54.694 | INFO     | __main__:train:345 - Training history saved to C:\Users\Sk868\OneDrive\Desktop\CODE_Cryptical_IT\final\CropGuard_AI_Project\crop_disease_ai\data\training_history.json
